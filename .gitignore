@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Xcode per-user settings and build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Compiled binaries / objects
+*.o
+*.out
+*.a
+*.dylib
+a.out
+
+# Editor / tooling
+.vscode/
+.idea/
+cmake-build-*/
+*.xcodeproj/
